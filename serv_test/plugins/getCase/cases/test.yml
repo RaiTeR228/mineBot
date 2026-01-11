@@ -1,0 +1,56 @@
+lootboxType: "LOOTBOX"
+enable: true
+caseId: "f00babb4-6510-4a0e-8b4f-924d2e9f7e0e"
+sizeInv: 54
+titleInv: "&0LootBox asd"
+name: "asd"
+itemKey:
+  material: "TRIPWIRE_HOOK"
+  displayname: "#77ff00&lKey asd"
+  lore:
+  - " "
+  unbreakable: true
+  glow: true
+  modelData: 0
+items:
+- slot: 1
+  chance: 55.0
+  itemStack:
+    v: 2586
+    type: "GRASS_BLOCK"
+  extraLore:
+  - "&7"
+  - "&7Chance: &f{chance}%"
+  - "&7"
+decorations:
+- item:
+    material: "BLACK_STAINED_GLASS_PANE"
+    displayname: "&7"
+    lore:
+    - " "
+    unbreakable: false
+    glow: false
+    modelData: 0
+  slots:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+animation:
+  animationType: "SPIN"
+  animationSlots:
+  - 48
+  - 46
+  - 47
+  noAnimationSlots:
+  - 50
+  - 51
+  - 52
+broadcastCase:
+  enable: true
+  messages: []

@@ -1,0 +1,41 @@
+config:
+    version: 11
+    type: cases
+DonateCase:
+    Cases:
+        test:
+            type: case
+            location:
+                x: 16.0
+                y: 67.0
+                z: 4.0
+                pitch: 27.0
+                yaw: 27.0
+                world: world
+        test2:
+            type: case
+            location:
+                x: 22.0
+                y: 68.0
+                z: 4.0
+                pitch: 4.0
+                yaw: 4.0
+                world: world
+        test3:
+            type: case
+            location:
+                x: 24.0
+                y: 68.0
+                z: 4.0
+                pitch: 6.0
+                yaw: 6.0
+                world: world
+        test4:
+            type: case
+            location:
+                x: 20.0
+                y: 69.0
+                z: 4.0
+                pitch: -17.0
+                yaw: -17.0
+                world: world

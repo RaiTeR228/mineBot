@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1748075760947
+  login: 1748074864383
+money: '0'
+last-account-name: x0rm
+logoutlocation:
+  world: 57d99b17-f54d-4314-8e83-a31c3f460813
+  world-name: world
+  x: 21.811786997666342
+  y: 67.0
+  z: 6.811086332497625
+  yaw: 174.71722412109375
+  pitch: 6.44944429397583

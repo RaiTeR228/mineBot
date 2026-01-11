@@ -1,0 +1,111 @@
+# звук, когда у игрока нет ключа
+# список звуков: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
+noKeySound: "ENTITY_VILLAGER_NO"
+# звук при открытии меню предпросмотра кейса
+previewCaseSound: "UI_BUTTON_CLICK"
+# звук во время анимации вращения
+spinSound: "UI_BUTTON_CLICK"
+# звук при получении награды
+winItemSound: "ENTITY_PLAYER_LEVELUP"
+# отвечает за открытие всех кейсов при SHIFT + ПКМ
+quickOpenCase: false
+
+spinData:
+  size: 27
+  title: "Розыгрыш..."
+  animationSlots:
+  - 11
+  - 12
+  - 13
+  - 14
+  - 15
+  itemDecorations:
+  - item:
+      material: "BLACK_STAINED_GLASS_PANE"
+      displayname: " "
+      lore: []
+      unbreakable: false
+      glow: false
+      modelData: 0
+    slots:
+    - 8
+    - 7
+    - 6
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+    - 0
+    - 26
+    - 25
+    - 24
+    - 23
+    - 22
+    - 21
+    - 20
+    - 19
+    - 18
+
+previewWinItem:
+  size: 27
+  title: "&0Вы выиграли..."
+  itemDecorations:
+  - item:
+      material: "BLACK_STAINED_GLASS_PANE"
+      displayname: " "
+      lore: []
+      unbreakable: false
+      glow: false
+      modelData: 0
+    slots:
+    - 14
+    - 13
+    - 12
+    - 11
+    - 10
+    - 9
+    - 8
+    - 7
+    - 6
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+    - 0
+    - 26
+    - 25
+    - 24
+    - 23
+    - 22
+    - 21
+    - 20
+    - 19
+    - 18
+    - 17
+    - 16
+    - 15
+  animationSlots:
+  - 16
+  noAnimationSlots:
+  - 15
+  slotWinItem: 13
+
+noAnimationItem:
+  material: "LIME_DYE"
+  displayname: "&7Открыть без анимации"
+  lore:
+  - "&7"
+  unbreakable: true
+  glow: true
+  modelData: 0
+
+animationItem:
+  material: "PURPLE_DYE"
+  displayname: "&7Открыть с анимацией вращения"
+  lore:
+  - "&7"
+  unbreakable: true
+  glow: false
+  modelData: 0

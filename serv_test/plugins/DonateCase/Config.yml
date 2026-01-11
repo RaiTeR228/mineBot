@@ -1,0 +1,35 @@
+config: # Пожалуйста, не изменяйте этот раздел
+  version: 25
+  type: config
+
+DonateCase:
+  # Проверять обновления плагина?
+  UpdateChecker: true
+  # Настройки MySQL
+  MySql:
+    Enabled: false
+    Host: 'localhost'
+    Port: 3306
+    DataBase: 'nameDataBase'
+    User: 'root'
+    Password: 'password'
+  # Доступные языки: en_US, es_ES, ru_RU, ua_UA
+  Languages: en_US
+  HologramDriver: DecentHolograms # Варианты: CMI, DecentHolograms, HolographicDisplays или FancyHolograms
+  LevelGroups: # Удалите этот раздел для отключения системы групп
+    legend: 4
+    deluxe: 3
+    vipplus: 2
+    vip: 1
+    default: 0
+  DateFormat: "dd.MM HH:mm:ss"
+  AddonsHelp: true # Показывать список команд для аддонов?
+  UsePackets: false # Для версий 1.18+ требуется установка плагина packetevents
+  # Кэширование для получения количества ключей, открытий кейсов и истории
+  # Работает только при включенном MySQL
+  # Используется для плейсхолдеров (GUI и PlaceholderAPI)
+  Caching: 20 # в тиках
+  # Установите spawn-protection=0 в server.properties
+  DisableSpawnProtection: true
+  # Проверять существование игрока с указанным ником на сервере
+  CheckPlayerName: true

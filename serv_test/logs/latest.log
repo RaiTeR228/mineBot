@@ -1,0 +1,252 @@
+[15:11:48] [ServerMain/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[15:11:51] [ServerMain/INFO]: Loaded 7 recipes
+[15:11:51] [Server thread/INFO]: Starting minecraft server version 1.20
+[15:11:51] [Server thread/INFO]: Loading properties
+[15:11:51] [Server thread/INFO]: This server is running Paper version git-Paper-17 (MC: 1.20) (Implementing API version 1.20-R0.1-SNAPSHOT) (Git: c287e92)
+[15:11:52] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[15:11:52] [Server thread/INFO]: Using 4 threads for Netty based IO
+[15:11:52] [Server thread/WARN]: [!] The timings profiler has been enabled but has been scheduled for removal from Paper in the future.
+    We recommend installing the spark profiler as a replacement: https://spark.lucko.me/
+    For more information please visit: https://github.com/PaperMC/Paper/issues/8948
+[15:11:52] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using 1 I/O threads, 2 worker threads, and gen parallelism of 2 threads
+[15:11:52] [Server thread/INFO]: Default game type: SURVIVAL
+[15:11:52] [Server thread/INFO]: Generating keypair
+[15:11:52] [Server thread/INFO]: Starting Minecraft server on *:25565
+[15:11:52] [Server thread/INFO]: Using default channel type
+[15:11:52] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[15:11:52] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[15:11:54] [Server thread/INFO]: [Wallet] ==================== Settings loaded ====================
+[15:11:54] [Server thread/INFO]: [Wallet] Wallets levels:
+[15:11:54] [Server thread/INFO]: [Wallet] 0: ceiling:10, price: -1
+[15:11:54] [Server thread/INFO]: [Wallet] 1: ceiling:25, price: 50
+[15:11:54] [Server thread/INFO]: [Wallet] 2: ceiling:40, price: 100
+[15:11:54] [Server thread/INFO]: [Wallet] 3: ceiling:65, price: 200
+[15:11:54] [Server thread/INFO]: [Wallet] 4: ceiling:80, price: 300
+[15:11:54] [Server thread/INFO]: [Wallet] 5: ceiling:150, price: 500
+[15:11:54] [Server thread/INFO]: [Wallet] Wallet slot: 10
+[15:11:55] [Server thread/INFO]: [Wallet] Wallet icon: ItemStack{CHEST x 1, TILE_ENTITY_META:{meta-type=TILE_ENTITY, display-name={"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_red","text":"Wallet (level %%0)"}],"text":""}, lore=[{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"You have %%1 ecus"}],"text":""}, {"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Still store %%2/%%3 coins"}],"text":""}], PublicBukkitValues={wallet:type=1b}, blockMaterial=CHEST}}
+[15:11:55] [Server thread/INFO]: [Wallet] Coin icon: ItemStack{EMERALD x 1, UNSPECIFIC_META:{meta-type=UNSPECIFIC, display-name={"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_green","text":"1 Ecus"}],"text":""}, lore=[{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"The unmissable money of Eliaze"}],"text":""}], PublicBukkitValues={wallet:type=2b}}}
+[15:11:55] [Server thread/INFO]: [Wallet] Log: true
+[15:11:55] [Server thread/INFO]: [Wallet] =========================================================
+[15:11:55] [Server thread/INFO]: [SpigotLibraryLoader] [getCase] Loading 2 libraries... please wait
+[15:11:55] [Server thread/INFO]: [SpigotLibraryLoader] [getCase] Loaded library C:\Users\RaiTer\Desktop\code\mineBot\serv_test\libraries\com\fasterxml\jackson\dataformat\jackson-dataformat-yaml\2.13.0\jackson-dataformat-yaml-2.13.0.jar
+[15:11:55] [Server thread/INFO]: [SpigotLibraryLoader] [getCase] Loaded library C:\Users\RaiTer\Desktop\code\mineBot\serv_test\libraries\com\fasterxml\jackson\core\jackson-databind\2.13.0\jackson-databind-2.13.0.jar
+[15:11:55] [Server thread/INFO]: [SpigotLibraryLoader] [getCase] Loaded library C:\Users\RaiTer\Desktop\code\mineBot\serv_test\libraries\org\yaml\snakeyaml\1.28\snakeyaml-1.28.jar
+[15:11:55] [Server thread/INFO]: [SpigotLibraryLoader] [getCase] Loaded library C:\Users\RaiTer\Desktop\code\mineBot\serv_test\libraries\com\fasterxml\jackson\core\jackson-core\2.13.0\jackson-core-2.13.0.jar
+[15:11:55] [Server thread/INFO]: [SpigotLibraryLoader] [getCase] Loaded library C:\Users\RaiTer\Desktop\code\mineBot\serv_test\libraries\com\fasterxml\jackson\dataformat\jackson-dataformat-xml\2.13.0\jackson-dataformat-xml-2.13.0.jar
+[15:11:55] [Server thread/INFO]: [SpigotLibraryLoader] [getCase] Loaded library C:\Users\RaiTer\Desktop\code\mineBot\serv_test\libraries\com\fasterxml\jackson\core\jackson-annotations\2.13.0\jackson-annotations-2.13.0.jar
+[15:11:55] [Server thread/INFO]: [SpigotLibraryLoader] [getCase] Loaded library C:\Users\RaiTer\Desktop\code\mineBot\serv_test\libraries\org\codehaus\woodstox\stax2-api\4.2.1\stax2-api-4.2.1.jar
+[15:11:55] [Server thread/INFO]: [SpigotLibraryLoader] [getCase] Loaded library C:\Users\RaiTer\Desktop\code\mineBot\serv_test\libraries\com\fasterxml\woodstox\woodstox-core\6.2.6\woodstox-core-6.2.6.jar
+[15:11:55] [Server thread/INFO]: [SpigotLibraryLoader] [DonateCase] Loading 3 libraries... please wait
+[15:11:55] [Server thread/INFO]: [SpigotLibraryLoader] [DonateCase] Loaded library C:\Users\RaiTer\Desktop\code\mineBot\serv_test\libraries\com\j256\ormlite\ormlite-jdbc\6.1\ormlite-jdbc-6.1.jar
+[15:11:55] [Server thread/INFO]: [SpigotLibraryLoader] [DonateCase] Loaded library C:\Users\RaiTer\Desktop\code\mineBot\serv_test\libraries\org\spongepowered\configurate-yaml\4.1.2\configurate-yaml-4.1.2.jar
+[15:11:55] [Server thread/INFO]: [SpigotLibraryLoader] [DonateCase] Loaded library C:\Users\RaiTer\Desktop\code\mineBot\serv_test\libraries\org\spongepowered\configurate-core\4.1.2\configurate-core-4.1.2.jar
+[15:11:55] [Server thread/INFO]: [SpigotLibraryLoader] [DonateCase] Loaded library C:\Users\RaiTer\Desktop\code\mineBot\serv_test\libraries\io\leangen\geantyref\geantyref\1.3.11\geantyref-1.3.11.jar
+[15:11:55] [Server thread/INFO]: [SpigotLibraryLoader] [DonateCase] Loaded library C:\Users\RaiTer\Desktop\code\mineBot\serv_test\libraries\org\checkerframework\checker-qual\3.12.0\checker-qual-3.12.0.jar
+[15:11:55] [Server thread/INFO]: [SpigotLibraryLoader] [DonateCase] Loaded library C:\Users\RaiTer\Desktop\code\mineBot\serv_test\libraries\com\google\errorprone\error_prone_annotations\2.6.0\error_prone_annotations-2.6.0.jar
+[15:11:55] [Server thread/INFO]: [SpigotLibraryLoader] [DonateCase] Loaded library C:\Users\RaiTer\Desktop\code\mineBot\serv_test\libraries\org\yaml\snakeyaml\1.28\snakeyaml-1.28.jar
+[15:11:55] [Server thread/INFO]: [SpigotLibraryLoader] [DonateCase] Loaded library C:\Users\RaiTer\Desktop\code\mineBot\serv_test\libraries\redis\clients\jedis\5.2.0\jedis-5.2.0.jar
+[15:11:55] [Server thread/INFO]: [SpigotLibraryLoader] [DonateCase] Loaded library C:\Users\RaiTer\Desktop\code\mineBot\serv_test\libraries\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar
+[15:11:55] [Server thread/INFO]: [SpigotLibraryLoader] [DonateCase] Loaded library C:\Users\RaiTer\Desktop\code\mineBot\serv_test\libraries\org\apache\commons\commons-pool2\2.12.0\commons-pool2-2.12.0.jar
+[15:11:55] [Server thread/INFO]: [SpigotLibraryLoader] [DonateCase] Loaded library C:\Users\RaiTer\Desktop\code\mineBot\serv_test\libraries\org\json\json\20240303\json-20240303.jar
+[15:11:55] [Server thread/INFO]: [SpigotLibraryLoader] [DonateCase] Loaded library C:\Users\RaiTer\Desktop\code\mineBot\serv_test\libraries\com\google\code\gson\gson\2.11.0\gson-2.11.0.jar
+[15:11:55] [Server thread/INFO]: [ViaVersion] Loading server plugin ViaVersion v5.4.0-SNAPSHOT
+[15:11:55] [Server thread/INFO]: [ViaVersion] ViaVersion 5.4.0-SNAPSHOT is now loaded. Registering protocol transformers and injecting...
+[15:11:56] [Via-Mappingloader-0/INFO]: [ViaVersion] Loading block connection mappings ...
+[15:11:56] [Via-Mappingloader-0/INFO]: [ViaVersion] Using FastUtil Long2ObjectOpenHashMap for block connections
+[15:11:57] [Server thread/INFO]: [ViaBackwards] Loading translations...
+[15:11:57] [Server thread/INFO]: [ViaBackwards] Registering protocols...
+[15:11:57] [Server thread/INFO]: [PlaceholderAPI] Loading server plugin PlaceholderAPI v2.11.6
+[15:11:57] [Server thread/INFO]: [LuckPerms] Loading server plugin LuckPerms v5.4.141
+[15:11:58] [Server thread/INFO]: [DecentHolograms] Loading server plugin DecentHolograms v2.8.17
+[15:11:58] [Server thread/INFO]: [Vault] Loading server plugin Vault v1.7.3-b131
+[15:11:58] [Server thread/INFO]: [ProtocolLib] Loading server plugin ProtocolLib v5.2.0-SNAPSHOT-679
+[15:12:00] [Server thread/INFO]: [Wallet] Loading server plugin Wallet v1.0
+[15:12:00] [Server thread/INFO]: [ViaBackwards] Loading server plugin ViaBackwards v5.4.0-SNAPSHOT
+[15:12:00] [Server thread/INFO]: [getCase] Loading server plugin getCase v3.0.4
+[15:12:00] [Server thread/INFO]: [Essentials] Loading server plugin Essentials v2.21.0
+[15:12:00] [Server thread/INFO]: [DonateCase] Loading server plugin DonateCase v2.2.9.1
+[15:12:00] [Server thread/INFO]: [CommandAPI] Loading server plugin CommandAPI v9.6.0
+[15:12:00] [Server thread/INFO]: [CommandAPI] Loaded platform NMS_1_20_R1 > NMS_CommonWithFunctions > NMS_Common > CommandAPIBukkit
+[15:12:00] [Server thread/INFO]: [CommandAPI] Hooked into Spigot successfully for Chat/ChatComponents
+[15:12:00] [Server thread/INFO]: [CommandAPI] Hooked into Adventure for AdventureChat/AdventureChatComponents
+[15:12:00] [Server thread/INFO]: [CommandAPI] Hooked into Paper for paper-specific API implementations
+[15:12:00] [Server thread/INFO]: [CMILib] Loading server plugin CMILib v1.5.4.3
+[15:12:00] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[15:12:00] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.4.141
+[15:12:01] [Server thread/INFO]:         __    
+[15:12:01] [Server thread/INFO]:   |    |__)   LuckPerms v5.4.141
+[15:12:01] [Server thread/INFO]:   |___ |      Running on Bukkit - Paper
+[15:12:01] [Server thread/INFO]: 
+[15:12:01] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[15:12:01] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
+[15:12:02] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[15:12:02] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[15:12:02] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 2335ms)
+[15:12:02] [Server thread/INFO]: [Vault] Enabling Vault v1.7.3-b131
+[15:12:02] [Server thread/INFO]: [Vault] [Economy] Essentials Economy found: Waiting
+[15:12:02] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
+[15:12:02] [Server thread/INFO]: [Vault] Enabled Version 1.7.3-b131
+[15:12:02] [Server thread/INFO]: [LuckPerms] Registered Vault permission & chat hook.
+[15:12:02] [Server thread/INFO]: [ProtocolLib] Enabling ProtocolLib v5.2.0-SNAPSHOT-679
+[15:12:02] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[15:12:02] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[15:12:02] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[15:12:02] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[15:12:02] [Server thread/INFO]: Preparing level "world"
+[15:12:03] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[15:12:03] [Server thread/INFO]: Time elapsed: 342 ms
+[15:12:03] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[15:12:03] [Server thread/INFO]: Time elapsed: 45 ms
+[15:12:03] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[15:12:03] [Server thread/INFO]: Time elapsed: 78 ms
+[15:12:03] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v5.4.0-SNAPSHOT
+[15:12:03] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 1.20-1.20.1 (763)
+[15:12:04] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.11.6
+[15:12:04] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[15:12:04] [Server thread/INFO]: [DecentHolograms] Enabling DecentHolograms v2.8.17
+[15:12:04] [Server thread/INFO]: [NBTAPI] [NBTAPI] Found Minecraft: v1_20_R1! Trying to find NMS support
+[15:12:04] [Server thread/INFO]: [NBTAPI] [NBTAPI] NMS support 'MC1_20_R1' loaded!
+[15:12:04] [Server thread/INFO]: [NBTAPI] [NBTAPI] Using the plugin 'DecentHolograms' to create a bStats instance!
+[15:12:04] [Server thread/INFO]: [Wallet] Enabling Wallet v1.0
+[15:12:04] [Server thread/INFO]: [ViaBackwards] Enabling ViaBackwards v5.4.0-SNAPSHOT
+[15:12:04] [Server thread/INFO]: [getCase] Enabling getCase v3.0.4
+[15:12:06] [Server thread/INFO]: [Essentials] Enabling Essentials v2.21.0
+[15:12:07] [Server thread/ERROR]: [Essentials] You are running an unsupported server version!
+[15:12:07] [Server thread/INFO]: [Essentials] Attempting to convert old kits in config.yml to new kits.yml
+[15:12:07] [Server thread/INFO]: [Essentials] No kits found to migrate.
+[15:12:07] [Server thread/INFO]: [Essentials] Selected 1.12+ Spawner Block Provider as the provider for SpawnerBlockProvider
+[15:12:07] [Server thread/INFO]: [Essentials] Selected 1.13+ Spawn Egg Provider as the provider for SpawnEggProvider
+[15:12:07] [Server thread/INFO]: [Essentials] Selected Paper Tick Count Provider as the provider for TickCountProvider
+[15:12:07] [Server thread/INFO]: [Essentials] Selected Paper Biome Key Provider as the provider for BiomeKeyProvider
+[15:12:07] [Server thread/INFO]: [Essentials] Selected Paper Known Commands Provider as the provider for KnownCommandsProvider
+[15:12:07] [Server thread/INFO]: [Essentials] Selected Paper Container Provider as the provider for ContainerProvider
+[15:12:07] [Server thread/INFO]: [Essentials] Selected 1.14.4+ Persistent Data Container Provider as the provider for PersistentDataProvider
+[15:12:07] [Server thread/INFO]: [Essentials] Selected Legacy InventoryView Abstract Class ABI Provider as the provider for InventoryViewProvider
+[15:12:07] [Server thread/INFO]: [Essentials] Selected Paper Material Tag Provider as the provider for MaterialTagProvider
+[15:12:07] [Server thread/INFO]: [Essentials] Selected Reflection Sync Commands Provider as the provider for SyncCommandsProvider
+[15:12:07] [Server thread/INFO]: [Essentials] Selected 1.20.5+ Banner Data Provider as the provider for BannerDataProvider
+[15:12:07] [Server thread/INFO]: [Essentials] Selected 1.14+ Sign Data Provider as the provider for SignDataProvider
+[15:12:07] [Server thread/INFO]: [Essentials] Selected 1.17.1+ World Info Provider as the provider for WorldInfoProvider
+[15:12:07] [Server thread/INFO]: [Essentials] Selected 1.12.2+ Player Locale Provider as the provider for PlayerLocaleProvider
+[15:12:07] [Server thread/INFO]: [Essentials] Selected Reflection Online Mode Provider as the provider for OnlineModeProvider
+[15:12:07] [Server thread/INFO]: [Essentials] Selected Paper Server State Provider as the provider for ServerStateProvider
+[15:12:07] [Server thread/INFO]: [Essentials] Selected 1.8.3+ Spawner Item Provider as the provider for SpawnerItemProvider
+[15:12:07] [Server thread/INFO]: [Essentials] Selected 1.11+ Item Unbreakable Provider as the provider for ItemUnbreakableProvider
+[15:12:07] [Server thread/INFO]: [Essentials] Selected Reflection Formatted Command Alias Provider as the provider for FormattedCommandAliasProvider
+[15:12:07] [Server thread/INFO]: [Essentials] Selected Legacy Damage Event Provider as the provider for DamageEventProvider
+[15:12:07] [Server thread/INFO]: [Essentials] Selected Paper Serialization Provider as the provider for SerializationProvider
+[15:12:07] [Server thread/INFO]: [Essentials] Selected 1.9-1.20.4 Potion Meta Provider as the provider for PotionMetaProvider
+[15:12:07] [Server thread/INFO]: [Essentials] Loaded 43465 items from items.json.
+[15:12:07] [Server thread/INFO]: [Essentials] Using locale ru_RU
+[15:12:07] [Server thread/INFO]: [Essentials] ServerListPingEvent: Spigot iterator API
+[15:12:08] [Server thread/INFO]: [Essentials] Starting Metrics. Opt-out using the global bStats config.
+[15:12:08] [Server thread/INFO]: [Vault] [Economy] Essentials Economy hooked.
+[15:12:08] [Server thread/INFO]: [Essentials] Using Vault based permissions (LuckPerms)
+[15:12:08] [Server thread/INFO]: [DonateCase] Enabling DonateCase v2.2.9.1
+[15:12:08] [Server thread/INFO]: [DonateCase] Hooked to PlaceholderAPI
+[15:12:08] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: DonateCase [2.2.9.1]
+[15:12:08] [Server thread/INFO]: [DonateCase] Registered 2 gui typed items
+[15:12:08] [Server thread/INFO]: [DonateCase] Registered 6 animations
+[15:12:08] [Server thread/INFO]: [DonateCase] Registered 5 actions
+[15:12:08] [Server thread/INFO]: [DonateCase] Registered 3 materials
+[15:12:08] [Server thread/INFO]: [DonateCase] Loaded 1 cases!
+[15:12:08] [Server thread/INFO]: [DonateCase] Using decentholograms as hologram driver
+[15:12:08] [Server thread/INFO]: [DonateCase] Using SQLITE database type!
+[15:12:08] [Server thread/INFO]: [DonateCase] Enabled in 445ms
+[15:12:08] [Server thread/INFO]: [CommandAPI] Enabling CommandAPI v9.6.0
+[15:12:08] [Server thread/INFO]: [CommandAPI] Hooked into Paper ServerResourcesReloadedEvent
+[15:12:08] [Server thread/INFO]: [CMILib] Enabling CMILib v1.5.4.3
+[15:12:10] [Server thread/INFO]: Server version: v1_20_R1 - 1.20.0 - paper  git-Paper-17 (MC: 1.20)
+[15:12:11] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: cmil [1.5.4.3]
+[15:12:11] [Server thread/INFO]: PlaceholderAPI hooked.
+[15:12:11] [Server thread/INFO]: Updated (EN) language file. Took 67ms
+[15:12:11] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[15:12:11] [Server thread/INFO]: 0 placeholder hook(s) registered!
+[15:12:11] [Server thread/INFO]: Running delayed init tasks
+[15:12:11] [Server thread/INFO]: [Essentials] Essentials found a compatible payment resolution method: Vault Compatibility Layer (v1.7.3-b131)!
+[15:12:11] [Craft Scheduler Thread - 3 - ViaVersion/INFO]: [ViaVersion] Finished mapping loading, shutting down loader executor.
+[15:12:11] [Craft Scheduler Thread - 5 - Essentials/INFO]: [Essentials] Получение информации о версии...
+[15:12:11] [Craft Scheduler Thread - 0 - Vault/INFO]: [Vault] Checking for Updates ... 
+[15:12:11] [Server thread/INFO]: [CommandAPI] Linked 0 Bukkit permissions to commands
+[15:12:11] [Server thread/INFO]: [CommandAPI] Reloading datapacks...
+[15:12:12] [Craft Scheduler Thread - 0 - Vault/INFO]: [Vault] No new version available
+[15:12:14] [Server thread/INFO]: Loaded 7 recipes
+[15:12:15] [Server thread/INFO]: [CommandAPI] Finished reloading datapacks
+[15:12:15] [Server thread/INFO]: [ViaVersion] You are running a development version of the plugin, please report any bugs to GitHub.
+[15:12:15] [Server thread/INFO]: Done (23.787s)! For help, type "help"
+[15:12:15] [Server thread/INFO]: Timings Reset
+[15:21:00] [User Authenticator #0/INFO]: UUID of player x0rm is 7bf41e6e-4001-32d0-8e8f-5ca3c96d3605
+[15:21:04] [Server thread/INFO]: x0rm joined the game
+[15:21:04] [Server thread/INFO]: x0rm[/127.0.0.1:37083] logged in with entity id 358 at ([world]20.39790631835578, 67.0, 6.621414587397187)
+[15:21:04] [Server thread/WARN]: [Essentials] Permissions lag notice with (LuckPermsHandler). Response took 30,303500ms. Summary: Getting group for x0rm
+[15:21:19] [Server thread/INFO]: x0rm issued server command: /getcase
+[15:22:50] [Server thread/INFO]: x0rm issued server command: /getcase reload
+[15:22:54] [Server thread/INFO]: x0rm issued server command: /getcase
+[15:22:58] [Server thread/INFO]: x0rm issued server command: /getcase reload
+[15:23:58] [Server thread/INFO]: x0rm issued server command: /getcase reload
+[15:24:16] [Server thread/INFO]: x0rm issued server command: /getcase create test
+[15:24:38] [Server thread/INFO]: x0rm issued server command: /getcase edit test
+[15:24:52] [Server thread/INFO]: x0rm issued server command: /getcase enable
+[15:24:56] [Server thread/INFO]: x0rm issued server command: /getcase enable *
+[15:25:36] [Server thread/INFO]: x0rm issued server command: /getcase setlocation
+[15:25:38] [Server thread/INFO]: x0rm issued server command: /getcase setlocation test
+[15:25:53] [Server thread/INFO]: x0rm issued server command: /getcase give x0rm test 1
+[15:26:17] [Server thread/INFO]: x0rm issued server command: /getcase
+[15:26:27] [Server thread/INFO]: x0rm issued server command: /getcase edit test
+[15:27:13] [Server thread/INFO]: x0rm has made the advancement [Diamonds!]
+[15:27:34] [Server thread/INFO]: x0rm issued server command: /getcase edit test
+[15:28:13] [Server thread/INFO]: x0rm issued server command: /getcase give x0rm test 1
+[15:28:34] [Server thread/INFO]: x0rm issued server command: /getcase give x0rm test 1
+[15:31:27] [Server thread/INFO]: x0rm issued server command: /getcase reload
+[15:31:27] [Server thread/INFO]: Loaded case test
+[15:31:35] [Server thread/INFO]: x0rm issued server command: /getcase enable asd
+[15:31:54] [Server thread/INFO]: x0rm issued server command: /getcase setlocation asd
+[15:31:58] [Server thread/INFO]: x0rm issued server command: /getcase setlocation asd
+[15:34:59] [Server thread/INFO]: x0rm issued server command: /dc givekey x0rm case 1
+[15:35:13] [luckperms-command-executor/INFO]: [LP] A group named vip could not be found.
+[15:36:00] [Server thread/INFO]: x0rm lost connection: Disconnected
+[15:36:00] [Server thread/INFO]: x0rm left the game
+[17:02:12] [Server thread/INFO]: Stopping server
+[17:02:12] [Server thread/INFO]: [CMILib] Disabling CMILib v1.5.4.3
+[17:02:12] [Server thread/INFO]: [CommandAPI] Disabling CommandAPI v9.6.0
+[17:02:12] [Server thread/INFO]: [DonateCase] Disabling DonateCase v2.2.9.1
+[17:02:12] [Server thread/INFO]: [Essentials] Disabling Essentials v2.21.0
+[17:02:12] [Server thread/INFO]: [Vault] [Economy] Essentials Economy unhooked.
+[17:02:12] [Server thread/INFO]: [getCase] Disabling getCase v3.0.4
+[17:02:12] [Server thread/INFO]: [ViaBackwards] Disabling ViaBackwards v5.4.0-SNAPSHOT
+[17:02:12] [Server thread/INFO]: [Wallet] Disabling Wallet v1.0
+[17:02:12] [Server thread/INFO]: [ProtocolLib] Disabling ProtocolLib v5.2.0-SNAPSHOT-679
+[17:02:12] [Server thread/INFO]: [Vault] Disabling Vault v1.7.3-b131
+[17:02:12] [Server thread/INFO]: [DecentHolograms] Disabling DecentHolograms v2.8.17
+[17:02:12] [Server thread/INFO]: [LuckPerms] Disabling LuckPerms v5.4.141
+[17:02:12] [Server thread/INFO]: [LuckPerms] Starting shutdown process...
+[17:02:12] [Server thread/INFO]: [LuckPerms] Closing storage...
+[17:02:12] [Server thread/INFO]: [LuckPerms] Goodbye!
+[17:02:12] [Server thread/INFO]: [PlaceholderAPI] Disabling PlaceholderAPI v2.11.6
+[17:02:12] [Server thread/INFO]: [ViaVersion] Disabling ViaVersion v5.4.0-SNAPSHOT
+[17:02:12] [Server thread/INFO]: [ViaVersion] ViaVersion has been disabled; uninjected the platform and shut down the scheduler.
+[17:02:12] [Server thread/INFO]: Saving players
+[17:02:12] [Server thread/INFO]: Saving worlds
+[17:02:12] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[17:02:12] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
+[17:02:12] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
+[17:02:12] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
+[17:02:12] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 158 entity chunks, 0 poi chunks in world 'world' in 0,08s
+[17:02:12] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[17:02:12] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
+[17:02:12] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_nether'
+[17:02:12] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_nether'
+[17:02:12] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_nether'
+[17:02:12] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 45 entity chunks, 0 poi chunks in world 'world_nether' in 0,02s
+[17:02:12] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[17:02:12] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
+[17:02:12] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_the_end'
+[17:02:12] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_the_end'
+[17:02:12] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_the_end'
+[17:02:12] [Server thread/INFO]: [ChunkHolderManager] Saved 10 block chunks, 10 entity chunks, 0 poi chunks in world 'world_the_end' in 0,05s
+[17:02:12] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[17:02:12] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[17:02:12] [Server thread/INFO]: Flushing Chunk IO
+[17:02:12] [Server thread/INFO]: Closing Thread Pool
+[17:02:12] [Server thread/INFO]: Closing Server

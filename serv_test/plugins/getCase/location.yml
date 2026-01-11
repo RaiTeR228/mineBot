@@ -1,0 +1,17 @@
+caseLocationData:
+- caseHologram:
+    hologramKey: "test_914f4923-8e4e-4a3f-9a71-87ad2dd979bf"
+    enable: true
+    lines:
+    - "&7-----------------"
+    - "#eaff4fCase test"
+    - "&7-----------------"
+    heightY: 2.1
+  location:
+    world: "world"
+    x: 26.0
+    "y": 68.0
+    z: 4.0
+    pitch: 0.0
+    yaw: 0.0
+  caseId: "8be49123-4a39-4ff0-a835-3ee1e14a08f6"

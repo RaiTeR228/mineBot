@@ -1,0 +1,68 @@
+config: # Пожалуйста, не изменяйте этот раздел
+  version: 27
+  type: lang
+
+# Локальные плейсхолдеры
+# %casetype% - тип кейса
+# %casetitle% - название кейса
+# %casedisplayname% - отображаемое имя кейса
+# %key% - количество ключей
+# %keys_<casetype>% - количество ключей
+# %keys_<casetype>_format% - количество ключей с форматированием
+# %player% - ник игрока
+
+prefix: '&7[&cDonateCase&7] &e'
+no-permission: '&cУ вас нет прав!'
+new-update: "&eДоступно новое обновление &cDonateCase &a%version%&e! Скачать &f- &ahttps://www.spigotmc.org/resources/donatecase.106701/"
+case-does-not-exist: '&cКейс &6%casetype% &cне существует.'
+case-already-exist: "&cКейс с именем &6%casename% &cуже существует!"
+case-already-created: '&cЭтот блок уже является донат-кейсом'
+case-added: '&eНовый кейс создан'
+case-removed: '&eДонат-кейс удалён'
+block-is-not-case: '&cВ этом блоке нет донат-кейса'
+keys-given: '&eИгроку &6%player% &eвыдано &c%key% &eключ(ей)'
+keys-given-target: '&eВам выдано &c%key% &eключей для кейса &6%casetitle%'
+keys-sets: '&eИгроку &6%player% &eустановлено &c%key% &eключ(ей)'
+keys-sets-target: '&eВам установлено &c%key% &eключей для кейса &6%casetitle%'
+keys-cleared: '&eУ игрока &6%player% &eудалено &c%key% &eключей из &6%casetype%'
+all-keys-cleared: '&eВсе ключи игроков удалены'
+case-destroy-disallow: '&cЛомать донат-кейсы запрещено'
+no-keys: "&cУ вас нет ключей для этого кейса. Купить можно здесь >>> &6www.jodexindustries.xyz"
+case-opens: '&cПожалуйста, подождите, кейс открывается'
+config-reloaded: '&aКонфиг перезагружен!'
+config-cache-reloaded: '&aКэш DonateCase перезагружен'
+list-of-cases: '&e%num%. &6%casetype% &3- &r%casetitle%'
+number-format-exception: "&cСтрока %string% не является числом"
+player-not-found: "&cИгрок %player% не найден!"
+help:
+  - '&9/%cmd% help &3- &2Помощь по плагину'
+  - '&9/%cmd% keys &7(&aИгрок&7) &3- &2Показать ключи'
+  - '&9/%cmd% opencase &7(&aТип кейса&7) &3- &2Открыть кейс'
+  - '&9/%cmd% cases &3- &2Показать все доступные кейсы'
+  - '&9/%cmd% create &7(&aТип кейса&7) (&aНазвание кейса&7) &3- &2Создать кейс &7(&6Смотрите на блок&7)'
+  - '&9/%cmd% delete &7[&aНазвание кейса&7]&3- &2Удалить кейс &7(&6Смотрите на кейс&7)'
+  - '&9/%cmd% givekey &7(&aИгрок&7) &7(&aТип кейса&7) &7(&aКлючи&7) &3- &2Выдать ключи игроку'
+  - '&9/%cmd% setkey &7(&aИгрок&7) &7(&aТип кейса&7) &7(&aКлючи&7) &3- &2Установить ключи игроку'
+  - '&9/%cmd% delkey &7(&aИгрок&7) &7(&aТип кейса&7) &7[&aКлючи&7] &3- &2Удалить ключи у игрока'
+  - '&9/%cmd% delkey all &7[&aТип кейса&7] &3- &2Удалить все ключи у всех игроков'
+  - '&9/%cmd% reload &3- &2Перезагрузить конфиг'
+  - '&9/%cmd% reload cache &3- &2Перезагрузить кэш'
+  - '&9/%cmd% addons &3- &2Показать загруженные аддоны'
+  - '&9/%cmd% addon &7(&aвключить&7/&cвыключить&7 | &aзагрузить&7/&cвыгрузить&7) (&aАддон&7) &3- &2Управление аддонами'
+  - '&9/%cmd% registry &7(&aанимации&7|&aдействия&7|&aматериалы&7|&aтипы предметов&7) &3- &2Список зарегистрированных элементов'
+
+help-addons:
+  format:
+    name: "&6%addon%" # Оставьте пустым, если не хотите разделять команды по именам аддонов
+    description: "&3- &2%description%"
+    command: "&9/dc %cmd% %args% %description%"
+help-player:
+  - '&9/%cmd% help &3- &2Помощь по плагину'
+  - '&9/%cmd% keys &3- &2Показать ваши ключи'
+  - '&9/%cmd% opencase &7(&aТип кейса&7) &3- &2Открыть кейс'
+my-keys:
+  - "&7Ваши ключи:"
+  - "&c&lДонат-&a&lКейс &7- &a%keys_case% &7ключей"
+player-keys:
+  - "&7Ключи игрока %player%:"
+  - "&c&lДонат-&a&lКейс &7- &a%keys_case% &7ключей"
